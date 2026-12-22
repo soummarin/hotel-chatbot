@@ -1,0 +1,31 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Generated runtime data & vector stores
+data/
+vector_store/
+
+# Frontend dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# OS & editor files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
