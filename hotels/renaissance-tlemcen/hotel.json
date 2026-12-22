@@ -1,0 +1,291 @@
+{
+  "id": "renaissance-tlemcen",
+  "slug": "renaissance-tlemcen",
+  "name": "Renaissance Tlemcen Hotel",
+  "subtitle": "Tlemcen • Plateau de Lalla Setti",
+  "is_demo": false,
+  "description": {
+    "fr": "Établissement 5 étoiles niché sur le plateau de Lalla Setti avec vue panoramique sur la ville historique de Tlemcen.",
+    "en": "5-star luxury hotel nestled on the Lalla Setti plateau offering panoramic views over historic Tlemcen.",
+    "ar": "فندق فاخر من فئة 5 نجوم يقع على هضبة لالة ستي مع إطلالة بانورامية على مدينة تلمسان التاريخية."
+  },
+  "location": {
+    "city": "Tlemcen",
+    "region": "Plateau de Lalla Setti",
+    "country": "Algérie",
+    "address": "Plateau de Lalla Setti, Tlemcen, Algérie",
+    "landmarks": [
+      "Palais El Mechouar (15 min)",
+      "Cascades d'El Ourit (20 min)",
+      "Observatoire Mirador",
+      "Grande Mosquée de Tlemcen",
+      "Mausolée de Sidi Boumediene",
+      "Musée de Tlemcen",
+      "Château de la Mansourah",
+      "Parc National de Tlemcen"
+    ]
+  },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "website": null,
+    "reception_hours": "24h/24"
+  },
+  "branding": {
+    "logo_url": "/hotels/renaissance-tlemcen/logo.webp",
+    "background_url": "/hotels/renaissance-tlemcen/backdrop.svg",
+    "theme": {
+      "mode": "dark",
+      "primary": "#D4AF37",
+      "primary_light": "#E8CA58",
+      "primary_dark": "#AA8529",
+      "background": "#050505",
+      "surface": "#0B0B0B",
+      "surface_elevated": "#161616",
+      "text": "#FFFFFF",
+      "muted": "#A3A3A3",
+      "user_bubble_text": "#050505",
+      "overlay_tint": "#050505",
+      "font_heading": "Playfair Display",
+      "font_body": "Inter"
+    }
+  },
+  "supported_languages": ["fr", "en", "ar"],
+  "default_language": "fr",
+  "welcome_greeting": {
+    "fr": "Bienvenue au Renaissance Tlemcen",
+    "en": "Welcome to Renaissance Tlemcen",
+    "ar": "مرحباً بكم في فندق رينيسانس تلمسان"
+  },
+  "welcome_message": {
+    "fr": "Comment puis-je rendre votre séjour sur le plateau de Lalla Setti exceptionnel ?",
+    "en": "How may I make your stay overlooking Tlemcen extraordinary?",
+    "ar": "كيف يمكنني جعل إقامتكم على هضبة لالة ستي استثنائية؟"
+  },
+  "suggested_questions": {
+    "fr": [
+      {
+        "icon": "hotel",
+        "title": "Services & Équipements",
+        "query": "Quels sont les services et équipements proposés par l'hôtel ?"
+      },
+      {
+        "icon": "clock",
+        "title": "Check-in & Check-out",
+        "query": "À quelle heure sont le check-in et le check-out ?"
+      },
+      {
+        "icon": "waves",
+        "title": "Spa & Bien-être",
+        "query": "Quels sont les horaires et services du Spa ?"
+      },
+      {
+        "icon": "map",
+        "title": "Attractions Locales",
+        "query": "Quelles attractions touristiques se trouvent à proximité ?"
+      }
+    ],
+    "en": [
+      {
+        "icon": "hotel",
+        "title": "Hotel Services",
+        "query": "What services and facilities does the hotel offer?"
+      },
+      {
+        "icon": "clock",
+        "title": "Check-in & Check-out",
+        "query": "What time are check-in and check-out?"
+      },
+      {
+        "icon": "waves",
+        "title": "Spa & Fitness",
+        "query": "What are the Spa hours and wellness facilities?"
+      },
+      {
+        "icon": "map",
+        "title": "Local Attractions",
+        "query": "What attractions are located near the hotel?"
+      }
+    ],
+    "ar": [
+      {
+        "icon": "hotel",
+        "title": "خدمات الفندق",
+        "query": "ما هي الخدمات والمرافق المتوفرة في الفندق؟"
+      },
+      {
+        "icon": "clock",
+        "title": "تسجيل الوصول والمغادرة",
+        "query": "ما هو موعد تسجيل الوصول والمغادرة؟"
+      },
+      {
+        "icon": "waves",
+        "title": "السبا والعافية",
+        "query": "ما هي ساعات عمل السبا ومرافقه؟"
+      },
+      {
+        "icon": "map",
+        "title": "المعالم القريبة",
+        "query": "ما هي المعالم السياحية القريبة من الفندق؟"
+      }
+    ]
+  },
+  "check_in_out": {
+    "check_in": "15:00",
+    "check_out": "12:00",
+    "notes": {
+      "fr": "Réception ouverte 24h/24 et service de clé mobile disponible.",
+      "en": "24-hour front desk and mobile key service available.",
+      "ar": "مكتب الاستقبال مفتوح على مدار 24 ساعة مع توفر خدمة المفتاح عبر الهاتف."
+    }
+  },
+  "amenities": {
+    "fr": [
+      "Spa Renaissance (9h00–21h00) : piscine intérieure chauffée, hammam traditionnel, sauna, massages sur réservation",
+      "Piscine extérieure",
+      "Centre de fitness ouvert 24h/24 pour les résidents",
+      "Court de tennis",
+      "Salon M Club (pour clients éligibles)",
+      "Parking souterrain gratuit et sécurisé + service voiturier gratuit",
+      "Wi-Fi haut débit (gratuit en chambre pour membres Marriott Bonvoy réservant directement)",
+      "Salles de conférence jusqu'à 500 personnes",
+      "Boutique de souvenirs"
+    ],
+    "en": [
+      "Renaissance Spa (9:00–21:00): heated indoor pool, traditional hammam, sauna, massages by reservation",
+      "Outdoor swimming pool",
+      "24/7 fitness center for residents",
+      "Tennis court",
+      "M Club lounge (for eligible guests)",
+      "Free secure underground parking and free valet service",
+      "High-speed Wi-Fi (free in-room for Marriott Bonvoy members booking directly)",
+      "Conference rooms for up to 500 guests",
+      "Gift shop"
+    ],
+    "ar": [
+      "سبا رينيسانس (9:00–21:00): مسبح داخلي مدفأ، حمام تقليدي، ساونا، وجلسات تدليك بالحجز المسبق",
+      "مسبح خارجي",
+      "مركز لياقة بدنية مفتوح 24 ساعة للنزلاء",
+      "ملعب تنس",
+      "صالة M Club (للضيوف المؤهلين)",
+      "موقف سيارات تحت الأرض مجاني وآمن مع خدمة صف السيارات مجاناً",
+      "واي فاي عالي السرعة (مجاني في الغرف لأعضاء Marriott Bonvoy عند الحجز المباشر)",
+      "قاعات مؤتمرات تتسع حتى 500 شخص",
+      "متجر هدايا"
+    ]
+  },
+  "services": {
+    "fr": [
+      "Service d'étage 24h/24",
+      "Réception 24h/24",
+      "Service de navette aéroport gratuit sur réservation (TLM à ~29,2 km et Es Senia Oran)",
+      "Service de blanchisserie",
+      "Service de réveil",
+      "Conciergerie pour excursions locales"
+    ],
+    "en": [
+      "24-hour room service",
+      "24-hour front desk",
+      "Free airport shuttle upon reservation (Zenata TLM ~29.2 km and Es Senia Oran)",
+      "Laundry service",
+      "Wake-up call service",
+      "Concierge excursion planning"
+    ],
+    "ar": [
+      "خدمة الغرف على مدار 24 ساعة",
+      "استقبال على مدار 24 ساعة",
+      "خدمة نقل مجانية من وإلى المطار بالحجز المسبق (مطار زناتة تلمسان ~29.2 كم ومطار السانية وهران)",
+      "خدمة غسيل الملابس",
+      "خدمة الإيقاظ",
+      "خدمة الكونسيرج لتنظيم الرحلات السياحية"
+    ]
+  },
+  "restaurants": [
+    {
+      "name": "Arabesque",
+      "cuisine_or_type": {
+        "fr": "Restaurant principal — cuisine internationale et locale",
+        "en": "Main restaurant — international and local cuisine",
+        "ar": "المطعم الرئيسي — مأكولات عالمية ومحلية"
+      },
+      "hours": "Petit-déjeuner 6h30–10h30 | Déjeuner 12h30–15h00 | Dîner 19h00–23h00",
+      "notes": {
+        "fr": "Petit-déjeuner buffet gratuit mentionné dans la FAQ.",
+        "en": "Complimentary buffet breakfast noted in FAQ.",
+        "ar": "بوفيه إفطار مجاني وفقاً للأسئلة الشائعة."
+      }
+    },
+    {
+      "name": "Alcazar",
+      "cuisine_or_type": {
+        "fr": "Restaurant signature méditerranéen",
+        "en": "Mediterranean signature restaurant",
+        "ar": "مطعم متوسطي مميز"
+      },
+      "hours": null,
+      "notes": {
+        "fr": "Horaires exacts non publiés dans la documentation.",
+        "en": "Exact opening hours not published in documentation.",
+        "ar": "ساعات العمل الدقيقة غير منشورة في الوثائق المتاحة."
+      }
+    },
+    {
+      "name": "Mirage",
+      "cuisine_or_type": {
+        "fr": "Lounge bar élégant",
+        "en": "Elegant lounge bar",
+        "ar": "لاونج بار أنيق"
+      },
+      "hours": "16h00–1h00",
+      "notes": {}
+    }
+  ],
+  "rooms": {
+    "summary": {
+      "fr": "Chambres et suites dotées d'une literie premium, d'une machine à café Nespresso, du Wi-Fi haut débit et d'un service d'étage 24h/24.",
+      "en": "Rooms and suites featuring premium bedding, Nespresso coffee machine, high-speed Wi-Fi, and 24-hour room service.",
+      "ar": "غرف وأجنحة مجهزة بأسرّة فاخرة وآلة قهوة نسبريسو وواي فاي عالي السرعة وخدمة غرف على مدار 24 ساعة."
+    },
+    "amenities": {
+      "fr": ["Literie premium", "Machine à café Nespresso", "Wi-Fi haut débit", "Service d'étage 24h/24"],
+      "en": ["Premium bedding", "Nespresso coffee machine", "High-speed Wi-Fi", "24-hour room service"],
+      "ar": ["أسرّة فاخرة", "آلة قهوة نسبريسو", "واي فاي عالي السرعة", "خدمة غرف 24 ساعة"]
+    },
+    "rates_published": false,
+    "categories": []
+  },
+  "policies": {
+    "fr": [
+      "Animaux de compagnie non autorisés.",
+      "Aucune borne de recharge pour véhicules électriques disponible sur place.",
+      "Réservation obligatoire pour les massages au Spa Renaissance.",
+      "Navette aéroport sur réservation préalable."
+    ],
+    "en": [
+      "Pets are not permitted on the property.",
+      "No electric vehicle charging stations are currently available on-site.",
+      "Advance reservation is required for Spa massages.",
+      "Airport shuttle requires advance reservation."
+    ],
+    "ar": [
+      "لا يُسمح باصطحاب الحيوانات الأليفة في الفندق.",
+      "لا تتوفر محطات شحن للسيارات الكهربائية حالياً.",
+      "الحجز المسبق إلزامي لجلسات التدليك في السبا.",
+      "تتوفر خدمة النقل إلى المطار بالحجز المسبق."
+    ]
+  },
+  "documents": [
+    "Brochure_Renaissance_Tlemcen.pdf",
+    "FAQ_Renaissance_Tlemcen_Recovered.md"
+  ],
+  "fallback_contact": {
+    "message": {
+      "fr": "Pour cette demande (tarifs, disponibilité en direct ou réservation), veuillez contacter directement la réception de l'Hôtel Renaissance Tlemcen.",
+      "en": "For this request (rates, live availability, or bookings), please contact the Renaissance Tlemcen Hotel front desk directly.",
+      "ar": "بخصوص هذا الطلب (الأسعار أو التوفر المباشر أو الحجوزات)، يرجى التواصل مباشرة مع مكتب الاستقبال في فندق رينيسانس تلمسان."
+    },
+    "phone": null,
+    "email": null,
+    "website": null
+  }
+}
