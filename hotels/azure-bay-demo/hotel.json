@@ -1,0 +1,274 @@
+{
+  "id": "azure-bay-demo",
+  "slug": "azure-bay-demo",
+  "name": "Azure Bay Cliffside Hotel (Demo)",
+  "subtitle": "Fictional Demo • Cap Turquoise",
+  "is_demo": true,
+  "description": {
+    "fr": "Établissement de démonstration fictif perché sur les falaises du Cap Turquoise (données synthétiques pour validation multi-hôtels).",
+    "en": "Clearly fictional demonstration coastal hotel perched on the Cap Turquoise cliffs (synthetic data for multi-hotel validation).",
+    "ar": "فندق تجريبي افتراضي يطل على منحدرات كاب توركواز (بيانات اصطناعية للتحقق من تعدد الفنادق)."
+  },
+  "location": {
+    "city": "Cap Turquoise",
+    "region": "Côte Méditerranéenne (Démo)",
+    "country": "Demo Territory",
+    "address": "12 Promenade du Cap Turquoise (Synthetic Demo Address)",
+    "landmarks": [
+      "Cap Turquoise Marina (5 km)",
+      "Sentier des Falaises d'Opale (10 min walk)",
+      "Phare de Cap Turquoise (12 min)"
+    ]
+  },
+  "contact": {
+    "phone": "+00 000 000 123",
+    "email": "concierge@azurebay-demo.example",
+    "website": "https://azurebay-demo.example",
+    "reception_hours": "24/7"
+  },
+  "branding": {
+    "logo_url": "/hotels/azure-bay-demo/logo.svg",
+    "background_url": "/hotels/azure-bay-demo/backdrop.svg",
+    "theme": {
+      "mode": "dark",
+      "primary": "#2DD4BF",
+      "primary_light": "#5EEAD4",
+      "primary_dark": "#0D9488",
+      "background": "#041017",
+      "surface": "#0A1B24",
+      "surface_elevated": "#122B38",
+      "text": "#F8FAFC",
+      "muted": "#94A3B8",
+      "user_bubble_text": "#041017",
+      "overlay_tint": "#041017",
+      "font_heading": "Playfair Display",
+      "font_body": "Inter"
+    }
+  },
+  "supported_languages": ["fr", "en", "ar"],
+  "default_language": "en",
+  "welcome_greeting": {
+    "fr": "Bienvenue à Azure Bay (Démo)",
+    "en": "Welcome to Azure Bay (Demo)",
+    "ar": "مرحباً بكم في فندق أزور باي (تجريبي)"
+  },
+  "welcome_message": {
+    "fr": "Découvrez nos services côtiers fictifs : Thalasso Spa, L'Horizon Bleu et recharge VE.",
+    "en": "Explore our fictional coastal property: Thalasso Spa, L'Horizon Bleu, pet policy & EV charging.",
+    "ar": "استكشف مرافق هذا الفندق التجريبي: سبا ثالاسو، مطعم الأفق الأزرق، سياسة الحيوانات ومحطات الشحن."
+  },
+  "suggested_questions": {
+    "fr": [
+      {
+        "icon": "sparkles",
+        "title": "Animaux & Recharge VE",
+        "query": "Les animaux sont-ils acceptés et avez-vous des bornes de recharge électrique ?"
+      },
+      {
+        "icon": "clock",
+        "title": "Check-in & Tarifs Démo",
+        "query": "Quels sont les horaires de check-in et vos tarifs démo de chambres ?"
+      },
+      {
+        "icon": "utensils",
+        "title": "Restaurants",
+        "query": "Quels sont les horaires de L'Horizon Bleu et du Rooftop Bar ?"
+      },
+      {
+        "icon": "waves",
+        "title": "Thalasso & Piscine",
+        "query": "Quels sont les horaires du Thalasso Marine Spa et de la piscine à débordement ?"
+      }
+    ],
+    "en": [
+      {
+        "icon": "sparkles",
+        "title": "Pets & EV Charging",
+        "query": "Are pets allowed and do you have electric vehicle charging stations?"
+      },
+      {
+        "icon": "clock",
+        "title": "Check-in & Demo Rates",
+        "query": "What are check-in hours and your synthetic demo room rates?"
+      },
+      {
+        "icon": "utensils",
+        "title": "Dining & Bars",
+        "query": "What are the opening hours of L'Horizon Bleu and Skyline Rooftop Bar?"
+      },
+      {
+        "icon": "waves",
+        "title": "Thalasso & Pool",
+        "query": "When are the Thalasso Marine Spa and Infinity Seawater Pool open?"
+      }
+    ],
+    "ar": [
+      {
+        "icon": "sparkles",
+        "title": "الحيوانات وشحن السيارات",
+        "query": "هل يُسمح بالحيوانات الأليفة وهل تتوفر محطات شحن للسيارات الكهربائية؟"
+      },
+      {
+        "icon": "clock",
+        "title": "المواعيد والأسعار التجريبية",
+        "query": "ما هي أوقات تسجيل الوصول والمغادرة والأسعار التجريبية للغرف؟"
+      },
+      {
+        "icon": "utensils",
+        "title": "المطاعم",
+        "query": "ما هي ساعات عمل مطعم L'Horizon Bleu وبار السطح؟"
+      },
+      {
+        "icon": "waves",
+        "title": "السبا والمسبح",
+        "query": "ما هي أوقات عمل سبا ثالاسو والمسبح اللامتناهي؟"
+      }
+    ]
+  },
+  "check_in_out": {
+    "check_in": "14:00",
+    "check_out": "11:00",
+    "notes": {
+      "fr": "Check-in anticipé / départ tardif démo à 40 EUR selon disponibilité.",
+      "en": "Synthetic demo early check-in / late check-out fee of 40 EUR subject to availability.",
+      "ar": "تسجيل وصول مبكر أو مغادرة متأخرة مقابل 40 يورو (بيانات تجريبية) حسب التوفر."
+    }
+  },
+  "amenities": {
+    "fr": [
+      "Piscine à débordement d'eau de mer chauffée (08h00–20h00)",
+      "Thalasso Marine Spa (10h00–20h00)",
+      "Club enfants Azur Kids Club 4–12 ans (09h00–18h00)",
+      "Accès direct par funiculaire à la crique privée",
+      "2 bornes de recharge VE 22 kW (Type 2) gratuites pour les clients",
+      "Wi-Fi fibre gratuit"
+    ],
+    "en": [
+      "Heated Infinity Seawater Pool (08:00–20:00)",
+      "Thalasso Marine Spa (10:00–20:00)",
+      "Azur Kids Club for ages 4–12 (09:00–18:00)",
+      "Private cove beach with funicular access",
+      "2 x 22 kW Type-2 EV charging stations (complimentary for guests)",
+      "Complimentary fiber Wi-Fi"
+    ],
+    "ar": [
+      "مسبح لا متناهي بمياه البحر الدافئة (08:00–20:00)",
+      "سبا ثالاسو البحري (10:00–20:00)",
+      "نادي أزور للأطفال من 4 إلى 12 سنة (09:00–18:00)",
+      "شاطئ خاص عبر القطار الجبلي المائل",
+      "محطتا شحن للسيارات الكهربائية بقدرة 22 كيلوواط (مجانية للنزلاء)",
+      "واي فاي ألياف بصرية مجاني"
+    ]
+  },
+  "services": {
+    "fr": [
+      "Réception multilingue 24h/24",
+      "Parking écologique extérieur gratuit (sans service voiturier)"
+    ],
+    "en": [
+      "24/7 multilingual front desk",
+      "Free outdoor eco-parking (no valet service)"
+    ],
+    "ar": [
+      "استقبال متعدد اللغات على مدار 24 ساعة",
+      "موقف سيارات خارجي مجاني (بدون خدمة صف السيارات)"
+    ]
+  },
+  "restaurants": [
+    {
+      "name": "L'Horizon Bleu",
+      "cuisine_or_type": {
+        "fr": "Fruits de mer & cuisine méditerranéenne",
+        "en": "Coastal seafood & Mediterranean dining",
+        "ar": "مأكولات بحرية ومتوسطية"
+      },
+      "hours": "12:00–15:30 & 19:00–22:30",
+      "notes": {}
+    },
+    {
+      "name": "Le Jardin d'Orangerie",
+      "cuisine_or_type": {
+        "fr": "Pavillon petit-déjeuner bio",
+        "en": "Organic breakfast pavilion",
+        "ar": "مطعم الإفطار العضوي"
+      },
+      "hours": "07:00–11:00",
+      "notes": {}
+    },
+    {
+      "name": "Skyline Rooftop Bar",
+      "cuisine_or_type": {
+        "fr": "Bar panoramique sur le toit",
+        "en": "Sunset rooftop cocktail terrace",
+        "ar": "بار السطح البانورامي"
+      },
+      "hours": "18:00–02:00",
+      "notes": {}
+    }
+  ],
+  "rooms": {
+    "summary": {
+      "fr": "Chambres Vue Jardin (140 EUR/nuit démo) et Suites Panoramiques Mer (290 EUR/nuit démo).",
+      "en": "Garden View Rooms (140 EUR/night demo) and Sea Panorama Suites (290 EUR/night demo).",
+      "ar": "غرف بإطلالة على الحديقة (140 يورو/ليلة تجريبي) وأجنحة بانورامية على البحر (290 يورو/ليلة تجريبي)."
+    },
+    "amenities": {
+      "fr": ["Balcon ou terrasse privée", "Produits bio", "Wi-Fi fibre"],
+      "en": ["Private balcony or terrace", "Organic amenities", "Fiber Wi-Fi"],
+      "ar": ["شرفة أو تراس خاص", "مستلزمات عضوية", "واي فاي سريع"]
+    },
+    "rates_published": true,
+    "categories": [
+      {
+        "name": "Chambre Vue Jardin",
+        "description": {
+          "fr": "34 m² avec balcon privé (donnée démo fictive).",
+          "en": "34 m² with private balcony (synthetic demo room).",
+          "ar": "34 م² مع شرفة خاصة (بيانات تجريبية)."
+        },
+        "nightly_rate": "140 EUR / night (demo)",
+        "is_demo_rate": true
+      },
+      {
+        "name": "Suite Panoramique Mer",
+        "description": {
+          "fr": "68 m² avec terrasse falaise et baignoire îlot (donnée démo fictive).",
+          "en": "68 m² with cliffside terrace and soaking tub (synthetic demo room).",
+          "ar": "68 م² مع تراس مطل على البحر (بيانات تجريبية)."
+        },
+        "nightly_rate": "290 EUR / night (demo)",
+        "is_demo_rate": true
+      }
+    ]
+  },
+  "policies": {
+    "fr": [
+      "Petits animaux de compagnie (<= 10 kg) acceptés moyennant un supplément démo de 25 EUR / nuit (max 1 par chambre).",
+      "2 bornes de recharge VE 22 kW disponibles gratuitement pour les clients.",
+      "Établissement intérieur 100 % non-fumeur."
+    ],
+    "en": [
+      "Small pets up to 10 kg welcome for a synthetic demo fee of 25 EUR / night (max 1 per room).",
+      "2 x 22 kW EV charging stations complimentary for registered guests.",
+      "100% smoke-free indoor property."
+    ],
+    "ar": [
+      "يُسمح بالحيوانات الأليفة الصغيرة حتى 10 كغ مقابل رسوم تجريبية 25 يورو/ليلة (حيوان واحد كحد أقصى للغرفة).",
+      "تتوفر محطتا شحن للسيارات الكهربائية بقدرة 22 كيلوواط مجاناً للنزلاء.",
+      "الفندق خالٍ تماماً من التدخين في المساحات الداخلية."
+    ]
+  },
+  "documents": [
+    "Azure_Bay_Demo_Guide.md"
+  ],
+  "fallback_contact": {
+    "message": {
+      "fr": "Cette information n'est pas couverte dans le guide démo. Contactez la réception fictive Azure Bay (Demo).",
+      "en": "This detail is not covered in the demo guide. Please contact the fictional Azure Bay (Demo) desk.",
+      "ar": "هذه المعلومة غير متوفرة في الدليل التجريبي. يرجى التواصل مع مكتب استقبال أزور باي التجريبي."
+    },
+    "phone": "+00 000 000 123",
+    "email": "concierge@azurebay-demo.example",
+    "website": "https://azurebay-demo.example"
+  }
+}
