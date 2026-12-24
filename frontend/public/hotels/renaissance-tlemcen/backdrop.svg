@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="goldGlow" cx="50%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#8A691B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="archGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8CA58" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#D4AF37" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#050505"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#goldGlow)"/>
+  <g opacity="0.5" fill="none" stroke="url(#archGrad)" stroke-width="1.5">
+    <path d="M360 900 V420 C360 220 560 120 800 120 C1040 120 1240 220 1240 420 V900"/>
+    <path d="M460 900 V440 C460 270 620 185 800 185 C980 185 1140 270 1140 440 V900"/>
+    <path d="M560 900 V470 C560 330 670 250 800 250 C930 250 1040 330 1040 470 V900"/>
+  </g>
+</svg>

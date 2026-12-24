@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="tealGlow" cx="50%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#0EA5E9" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#041017" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#041017"/>
+      <stop offset="65%" stop-color="#071E29"/>
+      <stop offset="100%" stop-color="#030C12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#horizon)"/>
+  <rect width="1600" height="900" fill="url(#tealGlow)"/>
+  <g fill="none" stroke="#5EEAD4" stroke-opacity="0.12" stroke-width="1.5">
+    <path d="M0 640 C 320 580, 560 700, 860 635 C 1160 570, 1380 680, 1600 620"/>
+    <path d="M0 700 C 360 645, 620 755, 920 690 C 1220 625, 1400 730, 1600 680"/>
+    <path d="M0 760 C 340 710, 680 805, 980 745 C 1240 695, 1420 785, 1600 740"/>
+  </g>
+</svg>
