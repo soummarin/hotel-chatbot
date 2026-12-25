@@ -1,4 +1,4 @@
-# Hotel Chatbot — Configurable Multi-Hotel AI Concierge
+# Hotel Chatbot: Multilingual RAG Concierge for Several Hotels
 
 **Hotel Chatbot** is a reusable, tenant-isolated **Multi-Hotel AI Concierge** platform built with **React**, **TypeScript**, **FastAPI**, **LangChain**, **ChromaDB**, **HuggingFace Multilingual Embeddings**, and **Ollama**.
 
