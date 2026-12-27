@@ -6,6 +6,12 @@ Each registered hotel operates with its own independent JSON configuration, cust
 
 ---
 
+## Demo
+
+![Hotel Chatbot answering two questions with its sources, then switching to Arabic](docs/demo/demo.gif)
+
+Recorded locally with `gemma3:1b` on Ollama and the fictional hotel Azure Bay. The answers come from its sample document.
+
 ## Architecture
 
 ```text
